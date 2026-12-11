@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · [**English**](README.en.md)
 
-**If you could build Hangzhou again, what would you do with the riverfront?** Lay the first road, give a neighborhood room to grow, or save the best stretch of shoreline for a public park. In CityLab you can build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
+**If you could build Hangzhou again, who gets the riverfront?** Lay out a business district or leave the shoreline open as a park. Build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
 
-**Get v0.3.0**　[Mac · Apple silicon][mac-arm]　|　[Mac · Intel][mac-intel]　|　[Windows · x64][windows]
+**Get v0.3.0**　[Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
 
 [37-second gameplay clip][video]　·　[First neighborhood](#build-your-first-neighborhood)　·　[FAQ](#frequently-asked-questions)
 
