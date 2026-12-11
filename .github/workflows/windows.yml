@@ -1,4 +1,4 @@
-name: Windows portable game
+name: CityLab portable releases
 on:
   release:
     types: [published]
@@ -12,33 +12,26 @@ permissions:
   contents: read
 jobs:
   play:
-    runs-on: windows-latest
-    timeout-minutes: 10
+    name: Play on ${{ matrix.platform }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { platform: Windows-x64, runner: windows-latest }
+          - { platform: macOS-arm64, runner: macos-15 }
+          - { platform: macOS-x64, runner: macos-15-intel }
     steps:
-      - uses: actions/checkout@v4
-      - name: Download the public release and verify the checksum
-        shell: pwsh
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Download the public package and verify its checksum and native architecture
         env:
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: node .github/qa/download.mjs "${{ matrix.platform }}"
+      - name: Play the extracted game offline in the system browser
+        shell: bash
         run: |
-          if ($env:TAG -notmatch '^v[0-9]+\.[0-9]+\.[0-9]+$') { throw 'Invalid release tag' }
-          $game = 'CityLab-' + $env:TAG.Substring(1) + '-Windows-x64'
-          $url = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/$env:TAG"
-          $zip = Join-Path $env:RUNNER_TEMP "$game.zip"
-          curl.exe --fail --location --silent --show-error --output $zip "$url/$game.zip"
-          if ($LASTEXITCODE) { throw 'ZIP download failed' }
-          $expected = ((Invoke-RestMethod "$url/SHA256SUMS.txt").Trim() -split '\s+')[0]
-          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $expected) { throw 'Checksum mismatch' }
-          $dest = Join-Path $env:RUNNER_TEMP 'CityLab 玩家 (QA)'
-          Expand-Archive -LiteralPath $zip -DestinationPath $dest
-          $root = Join-Path $dest $game
-          & (Join-Path $root 'runtime/node.exe') --version
-          if ($LASTEXITCODE) { throw 'Bundled Windows runtime failed' }
-          "CITYLAB_GAME_ROOT=$root" >> $env:GITHUB_ENV
-      - name: Play from the extracted ZIP in Microsoft Edge
-        shell: pwsh
-        run: |
-          npm.cmd install --no-save --no-package-lock --ignore-scripts playwright-core@1.55.0
-          if ($LASTEXITCODE) { throw 'QA dependency installation failed' }
-          node .github/qa/smoke.mjs "$env:CITYLAB_GAME_ROOT"
-          exit $LASTEXITCODE
+          npm install --no-save --no-package-lock --ignore-scripts playwright-core@1.55.0
+          node .github/qa/smoke.mjs "$CITYLAB_GAME_ROOT"

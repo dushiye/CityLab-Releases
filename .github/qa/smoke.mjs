@@ -16,7 +16,7 @@ const ready=async()=>{try{return (await (await fetch(base+'/__citylab/status',{s
 const windows=process.platform==='win32'
 function launch() {
   if(windows)return spawn(process.env.ComSpec,['/d','/c','call','Start CityLab.cmd'],{cwd:root,env,stdio:'ignore',windowsHide:true})
-  return spawn(process.execPath,['scripts/serve.mjs','--no-open'],{cwd:root,env,stdio:'ignore'})
+  return spawn(join(root,'Start CityLab.command'),['--no-open'],{cwd:tmpdir(),env,stdio:['ignore','inherit','inherit']})
 }
 assert.equal(await ready(),false,'test port already in use')
 const app=launch()
@@ -29,10 +29,10 @@ try{
   const [code]=await once(other,'exit')
   assert.equal(code,0,'second launch should reuse the first server')
   console.log('PASS server startup and duplicate launch')
-  browser=await chromium.launch({channel:windows?'msedge':'chrome',headless:true,args:windows?['--use-angle=swiftshader','--enable-unsafe-swiftshader']:['--use-angle=metal']})
-  const context=await browser.newContext({viewport:{width:1100,height:720},deviceScaleFactor:windows?0.65:1,acceptDownloads:true})
-  // Hosted Windows runners render WebGL on CPU. Exercise the shipped energy preset.
-  if(windows)await context.addInitScript(()=>localStorage.setItem('citylab-prefs',JSON.stringify({
+  browser=await chromium.launch({channel:windows?'msedge':'chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']})
+  const context=await browser.newContext({viewport:{width:1100,height:720},deviceScaleFactor:0.65,acceptDownloads:true})
+  // Exercise the energy preset on virtualized GPU runners.
+  await context.addInitScript(()=>localStorage.setItem('citylab-prefs',JSON.stringify({
     quality:'eco',shadows:false,reflections:false,vehicles:false,pedestrians:false,ao:false,
   })))
   const errors=[],external=[]
@@ -52,7 +52,9 @@ try{
   await activate(btn('开始规划'))
   await p.getByRole('region',{name:'城市开局简报'}).waitFor()
   await activate(btn('跳过开局简报'))
-  assert(await p.locator('.viewport canvas').isVisible())
+  const canvas=p.locator('.viewport canvas')
+  assert(await canvas.isVisible())
+  assert(await canvas.evaluate(el=>{const gl=el.getContext('webgl2');return Boolean(gl && !gl.isContextLost())}),'WebGL 2 context missing')
   console.log('PASS new Hangzhou city and planner on WebGL canvas')
   await activate(btn('返回主菜单'))
   await activate(btn('存档管理'))
@@ -79,6 +81,9 @@ try{
   if(!windows){
     for(let i=0;i<70 && await ready();i++)await delay(1000)
     assert.equal(await ready(),false,'server did not exit after closing the last tab')
+    if(app.exitCode===null)await once(app,'exit',{signal:AbortSignal.timeout(7000)})
+    assert.equal(app.exitCode,0,'Mac launcher did not exit cleanly')
+    console.log('PASS auto-shutdown after the final player left')
   }
   console.log('PASS browser exit, no external or failed requests')
 }finally{
