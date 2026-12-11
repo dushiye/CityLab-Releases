@@ -42,8 +42,7 @@ try{
   p.on('pageerror',e=>errors.push(e.message))
   p.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())})
   async function activate(control) {
-    await control.waitFor({state:'visible'})
-    assert(await control.isEnabled())
+    await control.and(p.locator(':enabled')).waitFor({state:'visible'})
     await control.press('Enter')
   }
   const btn=name=>p.getByRole('button',{name,exact:true})
