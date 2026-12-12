@@ -1,10 +1,10 @@
 # CityLab · City Planning Sandbox
 
-[简体中文](README.md) · [**English**](README.en.md)
+[简体中文](README.md) · [**English**](README.en.md)　[v0.4.0][release]
 
 **If you could build Hangzhou again, who gets the riverfront?** Lay out a business district or leave the shoreline open as a park. Build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
 
-**Get v0.4.0** [M‑series Mac][mac-arm] [Intel Mac][mac-intel] [Windows][windows]
+**Get** [Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
 
 [45s gameplay][video] · [First steps](#build-your-first-neighborhood) · [FAQ](#frequently-asked-questions)
 

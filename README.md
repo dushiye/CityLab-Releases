@@ -1,10 +1,10 @@
 # CityLab · 城市规划沙盒
 
-[**简体中文**](README.md) · [English](README.en.md)
+[**简体中文**](README.md) · [English](README.en.md)　[v0.4.0][release]
 
 **如果杭州可以从零开始，这一次，由你来规划。** 在真实地形上画下第一条路，盖起住宅，把最好的江岸留给公园，或者建成滨江商务区。建造、拆除、再试一次，都由你决定。
 
-**下载 v0.4.0** [M 系列 Mac][mac-arm] [Intel Mac][mac-intel] [Windows][windows]
+**下载** [M 系列 Mac][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
 
 [45 秒实机演示][video] · [新手教程](#你的第一座城市) · [常见问题](#常见问题)
 
