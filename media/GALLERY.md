@@ -2,9 +2,9 @@
 
 # 江湾 · 潮生岸 / Tidewater, Jiangwan
 
-同一片河岸，四次存档。我们在原创江湾地图上新建了一座自然地形城市，用游戏的道路和建筑编辑命令分批建设，依次推演 2、3、5 年。每一阶段都在公开版 v0.3.0 中打开存档、恢复同一机位后截图。摄影画质、正午、相同裁切；年份是城内模拟时间。
+同一片河岸，四次存档。我们在原创江湾地图上新建了一座自然地形城市，用游戏的道路和建筑编辑命令分批建设，依次推演 2、3、5 年。四份 v0.3.0 旧档均在 v0.4.0 离线发行包中打开，恢复同一机位后截图。摄影画质、正午、相同裁切。年份是城内模拟时间。
 
-One city, four saves. We started on Jiangwan’s empty terrain, built successive batches of roads and buildings with the game’s editor commands, and advanced the same city by two, three, then five years. Each save was opened in the public v0.3.0 player and photographed from the same camera, at noon, on the Photography preset. A lot can contain several buildings.
+One city, four saves. We started on Jiangwan’s empty terrain, built successive batches of roads and buildings with the game’s editor commands, and advanced the same city by two, three, then five years. Each v0.3.0 save was opened in the v0.4.0 player and photographed from the same camera, at noon, on the Photography preset. A lot can contain several buildings.
 
 [下载 2036 年的潮生岸存档 / Download the 2036 save](https://github.com/dushiye/CityLab-Releases/raw/refs/heads/main/media/Jiangwan-Tidewater-2036.citylab) · 在「存档管理 → 导入存档」打开 / Open **存档管理 → 导入存档** to play it.
 

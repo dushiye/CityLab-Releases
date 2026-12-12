@@ -4,9 +4,9 @@
 
 **If you could build Hangzhou again, who gets the riverfront?** Lay out a business district or leave the shoreline open as a park. Build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
 
-**Get v0.3.0**　[Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
+**Get v0.4.0**　[Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
 
-[37-second gameplay clip][video]　·　[First neighborhood](#build-your-first-neighborhood)　·　[FAQ](#frequently-asked-questions)
+[45-second gameplay clip][video]　·　[First neighborhood](#build-your-first-neighborhood)　·　[FAQ](#frequently-asked-questions)
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dushiye/CityLab-Releases/main/media/citylab-hero-mobile.jpg">
@@ -17,7 +17,18 @@ Prefer to take over a working city? Start in **Jiangwan**, an original waterfron
 
 ## See it in play
 
-**Watch a district grow.** This is Tidewater, a new settlement built on the original Jiangwan map. Across ten simulated years, the camera and midday light stay fixed. From the empty bank at top left, the first neighborhood grows to 12 lots and 15 road segments, then 97 lots and 107 segments. The final view shows 248 lots and 276 segments across the two banks.
+**Follow the tracks through Jiangwan.** In 0.4, an elevated rail line runs past homes and shops. Drop down to the promenade, switch to 午后 (Afternoon) in 游戏设置 (Settings) and watch the skyline reflected in the river. All 698 lots in this district are yours to change.
+
+<p>
+<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="An elevated line through Jiangwan"></a>
+<a href="media/hangzhou-banks.jpg"><img src="media/hangzhou-banks-preview.webp" width="48%" alt="A playable plan for the Qiantang River"></a>
+</p>
+
+**Try the other bank.** Open 存档管理 → 导入存档 and choose `assets/plans/Hangzhou-Riverbanks.citylab` inside your extracted folder. Explore 4,968 lots on both banks of the Qiantang. The terrain and main roads are based on geographic data. The development is a fictional plan you can rebuild. [Map credits][osm]
+
+### Start with an empty riverbank
+
+We reopened four Tidewater saves from 0.3 in the new 0.4 player. Across ten simulated years, the camera and midday light stay fixed. From the empty bank at top left, the first neighborhood grows to 12 lots and 15 road segments, then 97 lots and 107 segments. The final view shows 248 lots and 276 segments across the two banks.
 
 [![Four in-game views of the same waterfront in 2026, 2028, 2031 and 2036](media/growth-sequence.webp)](media/GALLERY.md)
 
@@ -28,7 +39,7 @@ Prefer to take over a working city? Start in **Jiangwan**, an original waterfron
 <a href="media/night.jpg"><img src="media/night-preview.webp" width="48%" alt="Night lights in the riverfront business district"></a>
 </p>
 
-[Download the 37-second gameplay clip · MP4][video]　·　[Street-level view](media/street.jpg)　·　[Jiangwan after dark](media/night.jpg)
+[Download the 45-second gameplay clip · MP4][video]　·　[Street-level view](media/street.jpg)　·　[Jiangwan after dark](media/night.jpg)
 
 ## Download and launch
 
@@ -36,9 +47,9 @@ Each ZIP includes the game, its maps and the local runtime. Once extracted, it p
 
 | Computer | Download ZIP |
 | --- | --- |
-| Mac with an Apple M-series chip | [Apple silicon · 44.6 MB][mac-arm] |
-| Intel-based Mac | [Intel Mac · 45.8 MB][mac-intel] |
-| Windows 10 or 11 with a 64-bit Intel or AMD processor | [Windows x64 · 40.8 MB][windows] |
+| Mac with an Apple M-series chip | [Apple silicon · 45.1 MB][mac-arm] |
+| Intel-based Mac | [Intel Mac · 46.3 MB][mac-intel] |
+| Windows 10 or 11 with a 64-bit Intel or AMD processor | [Windows x64 · 41.3 MB][windows] |
 
 **On Mac,** check ** → About This Mac** if you’re unsure which chip you have. Unzip the download, then double-click `Start CityLab.command`. **On Windows,** right-click the ZIP, choose **Extract All**, then double-click `Start CityLab.cmd` in the extracted folder. Your browser should open automatically. If it doesn’t, open the local address printed in the launcher. [Release notes][release] · [SHA-256 checksums][checksums]
 
@@ -60,9 +71,11 @@ Each ZIP includes the game, its maps and the local runtime. Once extracted, it p
 
 ## Build your first neighborhood
 
+The illustrated walkthrough uses 0.3 captures. The building controls are the same in 0.4.
+
 For your first session, **add one block to Jiangwan**. There are streets to connect to, so you can focus on three things a new neighborhood needs: homes, jobs and a clinic.
 
-1. **Find room to build.** Choose **进入城市** (Enter city) from the main menu. **跳过引导** skips the introduction. On the minimap at bottom right, click the west waterfront, roughly one fifth of the way from the left and just above halfway down. Any flat, empty stretch beside an existing road will also work. Zoom until you can see the road surface.
+1. **Find room to build.** Choose **进入城市** (Enter city) from the main menu. **跳过引导** skips the introduction. Click the northeast corner of the minimap and look for a flat, open stretch beside a road. Zoom until you can see the road surface.
 2. **Connect a street.** Press **G**, choose **社区街道** (Neighborhood street), and keep the straight, single-segment layout (**单路段**). Click an existing road to set the start. Move into the empty land, read the length, slope and cost in the preview, then click again to build. Another click extends the street. **结束绘制** ends the run. [See the road tool in action](media/road.gif)
 3. **Place some homes.** Press **B**. Paste **桂庭花苑** into the building search (**搜索建筑或风格**) and click the matching model card. Move beside the new road. Press **R** if you want to rotate the preview, then click when you see **点击放置 桂庭花苑**. If the plot overlaps something, give it more clearance.
 4. **Add jobs and a local clinic.** In the same search box, look up **市集大厅** (Market hall), pick its card and place it nearby. Do the same for **邻里卫生中心** (Neighborhood health center), leaving room along the street. Press **⌘ Z / Ctrl Z** to undo, or choose **拆除** (Bulldoze), click the building and try a different layout. [See a housing block rebuilt](media/rebuild.gif)
@@ -88,7 +101,7 @@ From the main menu, open **存档管理** (Saves) and choose **载入江湾对�
 <details>
 <summary><b>How do I get from a map view down to the street?</b></summary>
 
-On a Mac trackpad, slide with two fingers to pan, pinch to zoom, and hold Shift while sliding vertically to tilt. For a street view, open 视角 by the minimap and choose 平视. In mouse mode, drag with the left button to pan, use the wheel to zoom and drag with the right button to orbit or tilt.
+On a Mac trackpad, slide with two fingers to pan, pinch to zoom, and hold Shift while sliding vertically to tilt. For a street view, open 视角 by the minimap and choose 近地平视. In mouse mode, drag with the left button to pan, use the wheel to zoom and drag with the right button to orbit or tilt.
 
 </details>
 
@@ -122,14 +135,14 @@ Hangzhou and Shanghai use open elevation, water and road data. Jiangwan is an or
 
 Show us what you did with the waterfront, or report a problem with your OS, browser and the steps that triggered it. [Feedback and issues][issues]
 
-Full map and asset credits ship with the game. [© OpenStreetMap contributors][osm] · [OpenFreeMap][ofm] · [Terrain data][terrain]
+Full map and asset credits ship with the game. Planner and budget examples were captured in 0.3. [© OpenStreetMap contributors][osm] · [OpenFreeMap][ofm] · [Terrain data][terrain]
 
-[mac-arm]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.3.0/CityLab-0.3.0-macOS-arm64.zip
-[mac-intel]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.3.0/CityLab-0.3.0-macOS-x64.zip
-[windows]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.3.0/CityLab-0.3.0-Windows-x64.zip
-[release]: https://github.com/dushiye/CityLab-Releases/releases/tag/v0.3.0
-[video]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.3.0/CityLab-Jiangwan-gameplay.mp4
-[checksums]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.3.0/SHA256SUMS.txt
+[mac-arm]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-macOS-arm64.zip
+[mac-intel]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-macOS-x64.zip
+[windows]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-Windows-x64.zip
+[release]: https://github.com/dushiye/CityLab-Releases/releases/tag/v0.4.0
+[video]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-Jiangwan-gameplay.mp4
+[checksums]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/SHA256SUMS.txt
 [issues]: https://github.com/dushiye/CityLab-Releases/issues
 [apple-help]: https://support.apple.com/zh-cn/102445
 [osm]: https://www.openstreetmap.org/copyright
