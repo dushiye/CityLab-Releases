@@ -4,9 +4,9 @@
 
 **如果杭州可以从零开始，这一次，由你来规划。** 在真实地形上画下第一条路，盖起住宅，把最好的江岸留给公园，或者建成滨江商务区。建造、拆除、再试一次，都由你决定。
 
-**下载 v0.4.0**　[M 系列 Mac][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
+**下载 v0.4.0** [M 系列 Mac][mac-arm] [Intel Mac][mac-intel] [Windows][windows]
 
-[45 秒实机演示][video]　·　[新手教程](#你的第一座城市)　·　[常见问题](#常见问题)
+[45 秒实机演示][video] · [新手教程](#你的第一座城市) · [常见问题](#常见问题)
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dushiye/CityLab-Releases/main/media/citylab-hero-mobile.jpg">
@@ -39,7 +39,7 @@
 <a href="media/night.jpg"><img src="media/night-preview.webp" width="48%" alt="夜间亮灯的滨江商务区"></a>
 </p>
 
-[下载 45 秒实机演示 · MP4][video]　·　[近地街道视角](media/street.jpg)　·　[入夜后的江湾](media/night.jpg)
+[45 秒实机录像][video] · [街道视角](media/street.jpg) · [江湾夜景](media/night.jpg)
 
 ## 下载游戏
 

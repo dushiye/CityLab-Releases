@@ -4,9 +4,9 @@
 
 **If you could build Hangzhou again, who gets the riverfront?** Lay out a business district or leave the shoreline open as a park. Build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
 
-**Get v0.4.0**　[Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
+**Get v0.4.0** [M‑series Mac][mac-arm] [Intel Mac][mac-intel] [Windows][windows]
 
-[45-second gameplay clip][video]　·　[First neighborhood](#build-your-first-neighborhood)　·　[FAQ](#frequently-asked-questions)
+[45s gameplay][video] · [First steps](#build-your-first-neighborhood) · [FAQ](#frequently-asked-questions)
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dushiye/CityLab-Releases/main/media/citylab-hero-mobile.jpg">
@@ -39,7 +39,7 @@ We reopened four Tidewater saves from 0.3 in the new 0.4 player. Across ten simu
 <a href="media/night.jpg"><img src="media/night-preview.webp" width="48%" alt="Night lights in the riverfront business district"></a>
 </p>
 
-[Download the 45-second gameplay clip · MP4][video]　·　[Street-level view](media/street.jpg)　·　[Jiangwan after dark](media/night.jpg)
+[Gameplay · MP4][video] · [Street view](media/street.jpg) · [After dark](media/night.jpg)
 
 ## Download and launch
 
