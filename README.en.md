@@ -20,7 +20,7 @@ Prefer to take over a working city? Start in **Jiangwan**, an original waterfron
 **Follow the tracks through Jiangwan.** In 0.4, an elevated rail line runs past homes and shops. Drop down to the promenade, switch to 午后 (Afternoon) in 游戏设置 (Settings) and watch the skyline reflected in the river. All 698 lots in this district are yours to change.
 
 <p>
-<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="An elevated line through Jiangwan"></a>
+<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="A five-car train passing homes in Jiangwan"></a>
 <a href="media/hangzhou-banks.jpg"><img src="media/hangzhou-banks-preview.webp" width="48%" alt="A playable plan for the Qiantang River"></a>
 </p>
 

@@ -20,7 +20,7 @@
 **沿高架铁路，去江边看一场午后的光。** 0.4 的江湾新城有 698 个可编辑地块。沿着高架线从住宅区向江边移动，在「游戏设置 → 城市光照」切到「午后」，看云影和塔楼倒映在水面上。
 
 <p>
-<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="江湾高架线与沿线住区"></a>
+<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="江湾高架线上驶过住区的五节列车"></a>
 <a href="media/hangzhou-banks.jpg"><img src="media/hangzhou-banks-preview.webp" width="48%" alt="钱塘江两岸的假想规划"></a>
 </p>
 
