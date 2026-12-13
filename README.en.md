@@ -6,9 +6,9 @@
 
 Build offices close to the apartments so people can walk to work. Save the bank for a park and build the business district inland. CityLab is an offline 3D city builder set on real terrain in Hangzhou and Shanghai. Build both versions of your city, run them ten years ahead, and see what each choice costs.
 
-**Download**　[Windows x64][win]　·　[Mac · Apple silicon][arm]　·　[Mac · Intel][intel]
+**Download**  [Windows][win] · [Mac (M series)][arm] · [Intel Mac][intel]
 
-[32 seconds of gameplay][film]　·　[Play your first neighborhood](GUIDE.en.md)　·　[Setup](#download-and-play)　·　[FAQ](#faq)
+[Watch 32s][film] · [First steps](GUIDE.en.md) · [Setup](#download-and-play) · [FAQ](#faq)
 
 [![CityLab 0.9 in game. The Jiangwan skyline rises from the riverside promenade against forested hills.](media/09/harbor.webp)](media/09/harbor.jpg)
 

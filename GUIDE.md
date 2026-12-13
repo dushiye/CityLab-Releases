@@ -1,6 +1,6 @@
-[← 回到 CityLab](README.md)　·　[English guide](GUIDE.en.md)　·　[下载 0.9.0](README.md#下载与启动)
+[← 首页](README.md) · [English](GUIDE.en.md) · [下载 0.9.0](README.md#下载与启动)
 
-# 第一局，先建一条好住的街
+# 第一局，建一条街
 
 你要给一个新社区挑三块地。居民从哪儿回家？下楼买菜要不要过马路？诊所离住宅有多远？先把它们摆出来，接着推演一年，看这条街还缺什么。
 
