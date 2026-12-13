@@ -1,150 +1,127 @@
-# CityLab · City Planning Sandbox
+[简体中文](README.md)　·　**English**　　[0.9.0 · Streets & Hillsides][release]
 
-[简体中文](README.md) · [**English**](README.en.md)　[v0.4.0][release]
+# CityLab · A city-building sandbox
 
-**If you could build Hangzhou again, who gets the riverfront?** Lay out a business district or leave the shoreline open as a park. Build, bulldoze and try again on the real terrain of Hangzhou and Shanghai.
+**You have the best stretch of riverfront in Hangzhou. Who gets it?**
 
-**Get** [Apple silicon][mac-arm] · [Intel Mac][mac-intel] · [Windows][windows]
+Build offices close to the apartments so people can walk to work. Save the bank for a park and build the business district inland. CityLab is an offline 3D city builder set on real terrain in Hangzhou and Shanghai. Build both versions of your city, run them ten years ahead, and see what each choice costs.
 
-[45s gameplay][video] · [First steps](#build-your-first-neighborhood) · [FAQ](#frequently-asked-questions)
+**Download**　[Windows x64][win]　·　[Mac · Apple silicon][arm]　·　[Mac · Intel][intel]
 
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dushiye/CityLab-Releases/main/media/citylab-hero-mobile.jpg">
-  <img alt="In-game view of Jiangwan’s high-rise waterfront against wooded hills" src="media/citylab-hero.jpg">
-</picture>
+[32 seconds of gameplay][film]　·　[Play your first neighborhood](GUIDE.en.md)　·　[Setup](#download-and-play)　·　[FAQ](#faq)
 
-Prefer to take over a working city? Start in **Jiangwan**, an original waterfront district. Put jobs closer to housing and watch the commute. Build a school and see where its operating costs turn up in the budget. Keep a copy of the old plan so you can compare the two.
+[![CityLab 0.9 in game. The Jiangwan skyline rises from the riverside promenade against forested hills.](media/09/harbor.webp)](media/09/harbor.jpg)
 
-## See it in play
+*Jiangwan, an original city you can take apart and rebuild. Its new layout has 1,018 editable lots and 534 road and rail segments.*
 
-**Follow the tracks through Jiangwan.** In 0.4, an elevated rail line runs past homes and shops. Drop down to the promenade, switch to 午后 (Afternoon) in 游戏设置 (Settings) and watch the skyline reflected in the river. All 698 lots in this district are yours to change.
+## Would you build taller or closer together?
 
-<p>
-<a href="media/rail.jpg"><img src="media/rail-preview.webp" width="48%" alt="A five-car train passing homes in Jiangwan"></a>
-<a href="media/hangzhou-banks.jpg"><img src="media/hangzhou-banks-preview.webp" width="48%" alt="A playable plan for the Qiantang River"></a>
-</p>
+[![The same bend in the road with two housing layouts. Version 0.8 on the left and 0.9 on the right.](media/09/compare-parcel.webp)](media/09/compare-parcel.jpg)
 
-**Try the other bank.** Open 存档管理 → 导入存档 and choose `assets/plans/Hangzhou-Riverbanks.citylab` inside your extracted folder. Explore 4,968 lots on both banks of the Qiantang. The terrain and main roads are based on geographic data. The development is a fictional plan you can rebuild. [Map credits][osm]
+Both neighborhoods fit on the same 1.71 hectares. On the right, **the tallest building is 19 metres shorter** and the neighborhood gains about **2,070 m² of floor space**. Look between the buildings to see the trade-off. The share of green space drops from 71.5% to 50.2%.
 
-### Start with an empty riverbank
+Both layouts come with the game. Open the one on the right and hit Undo. With just the street left, where would you put a market? How much of the bend would you keep green?
 
-We reopened four Tidewater saves from 0.3 in the new 0.4 player. Across ten simulated years, the camera and midday light stay fixed. From the empty bank at top left, the first neighborhood grows to 12 lots and 15 road segments, then 97 lots and 107 segments. The final view shows 248 lots and 276 segments across the two banks.
+**[Try it yourself with the illustrated guide →](GUIDE.en.md)**
 
-[![Four in-game views of the same waterfront in 2026, 2028, 2031 and 2036](media/growth-sequence.webp)](media/GALLERY.md)
+## From the train line to the shopfront
 
-[Inspect each stage and download the finished city](media/GALLERY.md)
+<a href="media/09/B.jpg"><img src="media/09/B.webp" width="49%" alt="An elevated rail line threads through apartment towers"></a>
+<a href="media/09/street.jpg"><img src="media/09/street.webp" width="49%" alt="A street-level view of shops and pedestrians"></a>
 
-<p>
-<a href="media/street.jpg"><img src="media/street-preview.webp" width="48%" alt="Street-level view along a Jiangwan sidewalk"></a>
-<a href="media/night.jpg"><img src="media/night-preview.webp" width="48%" alt="Night lights in the riverfront business district"></a>
-</p>
+Follow the elevated railway through the apartment blocks. Drop to street level with **视角 → 平视** and take a look at the shops under the trees.
 
-[Gameplay · MP4][video] · [Street view](media/street.jpg) · [After dark](media/night.jpg)
+<a href="media/09/riparian.jpg"><img src="media/09/riparian.webp" width="49%" alt="Clouds reflected in a wooded river valley"></a>
+<a href="media/09/night.jpg"><img src="media/09/night.webp" width="49%" alt="Lights in the windows along the Jiangwan waterfront at night"></a>
 
-## Download and launch
+Press **H** to hide the tools. Use the sun icon to take the city from morning to night. Try Balanced for building, or switch to High with reflections enabled for a closer look at the glass towers.
 
-Each ZIP includes the game, its maps and the local runtime. Once extracted, it plays offline in a WebGL 2 browser such as Chrome or Edge. **The game interface is in Simplified Chinese.** The walkthrough below includes the Chinese labels you’ll see on screen.
+These are in-game captures on High in 0.9, apart from the left half of the housing comparison. Click any image to enlarge it. [View the gallery](media/09/GALLERY.md) · [Watch the game in motion][film]
 
-| Computer | Download ZIP |
-| --- | --- |
-| Mac with an Apple M-series chip | [Apple silicon · 45.1 MB][mac-arm] |
-| Intel-based Mac | [Intel Mac · 46.3 MB][mac-intel] |
-| Windows 10 or 11 with a 64-bit Intel or AMD processor | [Windows x64 · 41.3 MB][windows] |
+## Download and play
 
-**On Mac,** check ** → About This Mac** if you’re unsure which chip you have. Unzip the download, then double-click `Start CityLab.command`. **On Windows,** right-click the ZIP, choose **Extract All**, then double-click `Start CityLab.cmd` in the extracted folder. Your browser should open automatically. If it doesn’t, open the local address printed in the launcher. [Release notes][release] · [SHA-256 checksums][checksums]
+Each ZIP includes the game, maps, example saves and runtime. Play offline in a WebGL 2 browser, with no account. **The game interface is in Simplified Chinese.** The [English guide](GUIDE.en.md) gives you the exact labels to look for and building names to paste into search.
 
-## What can you do with a city?
+| Computer | Download 0.9.0 | Open after extracting |
+| --- | --- | --- |
+| Windows 10 or 11 · 64-bit Intel or AMD | [41.6 MB][win] | `Start CityLab.cmd` |
+| Mac · Apple silicon | [45.4 MB][arm] | `Start CityLab.command` |
+| Mac · Intel | [46.6 MB][intel] | `Start CityLab.command` |
 
-- **Start with a real landscape.** Each map covers roughly 20 × 20 km. Begin with Hangzhou’s lakes and hills or Shanghai’s river plain. You can also retain the main road network, or redevelop a sample area with existing streets and building footprints.
-- **Try the idea while it’s fresh.** Place a single house, or draw a parcel, set its floor area ratio and height limit, and preview a whole development. Construction, demolition and undo are immediate.
-- **Take the city with you.** Its maps, building library and simulation run locally. Play on a train without a connection. Export a `.citylab` file and a friend can pick up where you left off.
-- **Get a second opinion.** On a fresh landscape, chief planner Lin Zhiyuan points out possible starting sites and roads leading off the map. Follow the changing development goals, skip the briefing, or choose the free sandbox.
-- **See who benefits, and who pays.** Homes, workplaces and streets feed the same simulation. Compare commuting times after a road connection, or check the annual accounts after expanding public services.
-- **Keep both versions of a good idea.** Branch a city, change one decision, and run each plan forward. You can keep the greener neighborhood alongside the plan that gets people to work sooner.
+On Windows, right-click the ZIP and choose **Extract All**. On a Mac, check **About This Mac** for your chip, then double-click the ZIP. Open the launcher and leave its window running. If a browser tab doesn’t open, copy the local address from that window into Chrome or Edge.
 
-<p>
-<a href="media/planner.jpg"><img src="media/planner-preview.webp" width="48%" alt="Lin Zhiyuan introduces Hangzhou in the opening briefing"></a>
-<a href="media/finance.jpg"><img src="media/finance-preview.webp" width="48%" alt="The city finance panel with annual revenue and expenditure"></a>
-</p>
+Upgrading? Export important saves, close the old game and extract the new ZIP into a separate folder. [Release notes][release] · [Checksums][sha] · [Previous version 0.4.0][previous]
 
-[Meet the planner in game](media/planner.jpg) · [Open the in-game city accounts](media/finance.jpg)
+## Three ways to spend an evening
 
-## Build your first neighborhood
+**Start with a river and a road.** Hangzhou and Shanghai each give you roughly 20 × 20 km of real terrain. Start on bare land with **自然地形重建**. Your planner, Lin Zhiyuan, suggests starting sites and follows your city through eight stages. Choose **完全自由沙盒** to go your own way. All tools are available from day one.
 
-The illustrated walkthrough uses 0.3 captures. The building controls are the same in 0.4.
+**Rebuild a neighborhood.** Pick **新建城市 → 江湾新城 → 江湾新城 · 滨江都会** and click **开始规划**. Take out a tower, cut a street through a block or draw a plot and let the game arrange buildings to fit your height, density and greenery targets. Construction and demolition are immediate. Undo works on both.
 
-For your first session, **add one block to Jiangwan**. There are streets to connect to, so you can focus on three things a new neighborhood needs: homes, jobs and a clinic.
+**Trade cities with a friend.** Export a `.citylab` save from **存档管理**. A friend on Mac or Windows can import their own copy. Come back a week later and see what each of you did with the same riverbank.
 
-1. **Find room to build.** Choose **进入城市** (Enter city) from the main menu. **跳过引导** skips the introduction. Click the northeast corner of the minimap and look for a flat, open stretch beside a road. Zoom until you can see the road surface.
-2. **Connect a street.** Press **G**, choose **社区街道** (Neighborhood street), and keep the straight, single-segment layout (**单路段**). Click an existing road to set the start. Move into the empty land, read the length, slope and cost in the preview, then click again to build. Another click extends the street. **结束绘制** ends the run. [See the road tool in action](media/road.gif)
-3. **Place some homes.** Press **B**. Paste **桂庭花苑** into the building search (**搜索建筑或风格**) and click the matching model card. Move beside the new road. Press **R** if you want to rotate the preview, then click when you see **点击放置 桂庭花苑**. If the plot overlaps something, give it more clearance.
-4. **Add jobs and a local clinic.** In the same search box, look up **市集大厅** (Market hall), pick its card and place it nearby. Do the same for **邻里卫生中心** (Neighborhood health center), leaving room along the street. Press **⌘ Z / Ctrl Z** to undo, or choose **拆除** (Bulldoze), click the building and try a different layout. [See a housing block rebuilt](media/rebuild.gif)
+[![A playable plan for the Qiantang River on Hangzhou’s real terrain](media/09/waterfront.webp)](media/09/waterfront.jpg)
 
-![Drawing two connected street segments in the running game](media/road.gif)
+*Hangzhou. In **存档管理 → 导入存档**, open `assets/plans/Hangzhou-Riverbanks.citylab` to explore 4,968 editable lots. The terrain and main roads are based on geographic data. The development is an imagined plan.*
 
-[Road preview and costs](media/tutorial-road.webp) · [Housing search and placement preview](media/tutorial-housing.webp) · [The finished block](media/tutorial-block.webp)
+## Build your first street
 
-**Check what changed.** Open City Management (城市管理中心), then Population & Housing (人口住房). The housing supply section (住房供应) reports total capacity in homes (住房总容量). Switch to Finance (财政) for the annual accounts. Capacity changes when you build. Click the year and advance **1 year** to see how households and employers begin to respond.
+1. **Clear a site.** In **存档管理 → 导入存档**, import `assets/plans/Jiangwan-zone09.citylab`. Undo twice to remove the homes and then the road.
+2. **Lay a street.** Press **G**, choose **社区街道** and click once at each end. Click **结束绘制** to finish.
+3. **Give people a home, work and care.** Press **B** and search for **桂庭花苑** (apartments). Select the model and place it beside the road. Add **市集大厅** (market) and **邻里卫生中心** (clinic) across the street. Press **V** to stop building.
+4. **See who moves in.** Open **城市管理中心 → 人口住房** to check housing capacity. Close the panel, click the year and select **1 年** to see how the neighborhood changes.
 
-## One Jiangwan, three futures
+[Full walkthrough, trackpad controls and troubleshooting](GUIDE.en.md)
 
-From the main menu, open **存档管理** (Saves) and choose **载入江湾对照实验** to load three plans. You’ll enter the transit-first city (公交优先), with a baseline (基准方案) and a neighborhood park plan (社区绿网) alongside it.
+## Take the same city ten years into two different futures
 
-1. Open **平行世界** (Parallel Worlds). Under **对照方案**, select the baseline. Expand **增加对照方案** and add the park plan.
-2. Set **推演跨度** to **10 年**, then choose **比较方案**. Start with two measures. What happened to the commute when the city added metro service? What happened to its annual budget?
-3. In the park plan, five commercial sites became green spaces. Look at employment and living conditions side by side. In your own city, **建立平行方案** lets you keep a branch and try a different choice.
+Open **存档管理 → 载入江湾对照实验**. You’ll start in the transit plan, **公交优先**. Open **平行世界** and choose **基准方案** as the baseline under **对照方案**. Expand **增加对照方案** to add **社区绿网**, the green network. Set **推演跨度** to **10 年**, then click **比较方案**.
 
-[See the three plans after the same ten-year run](media/compare-jiangwan.jpg)
+Start with commute time (**通勤时间**) and the annual budget balance (**年度财政结余**). How much would you spend each year to give everyone a few minutes back each morning? Now look at employment and satisfaction in the greener plan. Use **建立平行方案** to try a variation of your own.
 
-## Frequently asked questions
+## FAQ
 
 <details>
-<summary><b>How do I get from a map view down to the street?</b></summary>
+<summary><b>Why look at the budget if money is unlimited?</b></summary>
 
-On a Mac trackpad, slide with two fingers to pan, pinch to zoom, and hold Shift while sliding vertically to tilt. For a street view, open 视角 by the minimap and choose 近地平视. In mouse mode, drag with the left button to pan, use the wheel to zoom and drag with the right button to orbit or tilt.
+You can build immediately while the city still tracks what construction and upkeep cost. To play with a spending limit, uncheck 无限资金 when creating a city.
 
 </details>
 
 <details>
-<summary><b>Can I bring a city to another computer or send it to a friend?</b></summary>
+<summary><b>How much of Hangzhou and Shanghai is real?</b></summary>
 
-Yes. Autosaves belong to the browser profile you played in. Before switching browsers or computers, or clearing browser data, open 存档管理 and export the city as a `.citylab` file. Choose 导入存档 on the other Mac or Windows PC to import it.
-
-</details>
-
-<details>
-<summary><b>What if macOS asks me to verify the launcher?</b></summary>
-
-Check that the ZIP came from this release page. You can also compare its SHA-256 checksum. After trying to open it, macOS may offer **Open Anyway** for this specific launcher in **System Settings → Privacy & Security**. [Apple’s instructions](https://support.apple.com/en-us/102445)
+The terrain and waterways come from geographic data. You can start with the main road network or a sample district with roads and approximate buildings reconstructed from footprints. The economy, housing, traffic and population figures are simulated scenarios for comparing plans.
 
 </details>
 
 <details>
-<summary><b>How do I quit the game?</b></summary>
+<summary><b>How do I get a street view or improve performance?</b></summary>
 
-Keep the launcher window open while playing. In the main menu choose 退出游戏 → 保存并退出 (Save and quit), then close the game tabs. The local server stops automatically.
+Open 视角 in the lower right. Choose 平视 for street level, 鸟瞰 for an angled view or 俯视 for a plan view. On a Mac trackpad, hold Shift and slide two fingers vertically to tilt. For a demanding city try 均衡 (Balanced) or 节能 (Energy Saver) under 游戏设置.
 
 </details>
 
 <details>
-<summary><b>How closely does it model a real city?</b></summary>
+<summary><b>Where are my saves?</b></summary>
 
-Hangzhou and Shanghai use open elevation, water and road data. Jiangwan is an original map. Population, journey times and public finances are scenario results from a simplified simulation, designed to help you compare your own plans.
+They live in the browser profile you used to play. Export them before clearing browser data or changing computers. Use 退出游戏 → 保存并退出 to save and quit, then close the game tabs. For the game itself, use a platform ZIP above. The GitHub Source code archives contain this showcase repository.
 
 </details>
 
-Show us what you did with the waterfront, or report a problem with your OS, browser and the steps that triggered it. [Feedback and issues][issues]
+[Share a favorite street corner or report an issue][issues]. For problems, include your operating system, browser and steps to reproduce.
 
-Full map and asset credits ship with the game. Planner and budget examples were captured in 0.3. [© OpenStreetMap contributors][osm] · [OpenFreeMap][ofm] · [Terrain data][terrain]
+Map data © [OpenStreetMap contributors][osm] · [OpenFreeMap][ofm] · [OpenMapTiles][omt] · [Terrain credits][terrain]. Full credits are in `THIRD_PARTY.md` in the player download.
 
-[mac-arm]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-macOS-arm64.zip
-[mac-intel]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-macOS-x64.zip
-[windows]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-0.4.0-Windows-x64.zip
-[release]: https://github.com/dushiye/CityLab-Releases/releases/tag/v0.4.0
-[video]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/CityLab-Jiangwan-gameplay.mp4
-[checksums]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.4.0/SHA256SUMS.txt
+[win]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.9.0/CityLab-0.9.0-Windows-x64.zip
+[arm]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.9.0/CityLab-0.9.0-macOS-arm64.zip
+[intel]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.9.0/CityLab-0.9.0-macOS-x64.zip
+[release]: https://github.com/dushiye/CityLab-Releases/releases/tag/v0.9.0
+[film]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.9.0/CityLab-Jiangwan-gameplay.mp4
+[sha]: https://github.com/dushiye/CityLab-Releases/releases/download/v0.9.0/SHA256SUMS.txt
+[previous]: https://github.com/dushiye/CityLab-Releases/releases/tag/v0.4.0
 [issues]: https://github.com/dushiye/CityLab-Releases/issues
-[apple-help]: https://support.apple.com/zh-cn/102445
 [osm]: https://www.openstreetmap.org/copyright
 [ofm]: https://openfreemap.org/
+[omt]: https://openmaptiles.org/
 [terrain]: https://registry.opendata.aws/terrain-tiles/
